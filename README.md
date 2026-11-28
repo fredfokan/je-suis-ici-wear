@@ -5,6 +5,13 @@ la montre relève ta position GPS, affiche une petite carte satellite, et l'envo
 d'un appui à l'appli **Je suis ici** du téléphone, qui propose aussitôt de la
 partager par WhatsApp, Telegram, Gmail…
 
+<p align="center">
+  <img src="docs/montre.png" width="260" alt="Je suis ici sur Galaxy Watch">
+  &nbsp;&nbsp;
+  <img src="docs/telephone.jpg" width="260" alt="Position reçue sur le téléphone">
+</p>
+<p align="center"><sub>Sur la montre (carte floutée) → reçue sur le téléphone, prête à partager (position de démonstration, ⌚ dans le bandeau)</sub></p>
+
 ## Télécharger
 
 - Montre : https://github.com/fredfokan/je-suis-ici-wear/releases/latest/download/je-suis-ici-wear.apk
